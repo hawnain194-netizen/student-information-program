@@ -1,0 +1,10 @@
+a=input("enter your name")
+b=int(input("enter your age "))
+c=input("enter your city")
+d=int(input("enter your class"))
+
+print("_________about me_________")
+print("name:",a)
+print("age:",b)
+print("city",c)
+print("class:",d)
